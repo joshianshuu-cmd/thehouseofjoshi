@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import castle from "@/assets/castle-hero.jpg";
 import { Section, GoldButton } from "@/components/sites/Section";
 
-import { ArrowRight, ShieldCheck, Layers, Sparkles, Vault, Palette, Coins, Gem, LockKeyhole, Network } from "lucide-react";
+import { ArrowLeftRight, ArrowRight, ShieldCheck, Layers, Sparkles, Vault, Palette, Coins, Gem, LockKeyhole, Network } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -65,18 +65,23 @@ function Home() {
             <h1 className="font-display text-4xl leading-[1.05] sm:text-6xl lg:text-7xl">One House.<br /><span className="gold-text">Choose your path.</span></h1>
             <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground lg:mx-0 sm:text-lg">Trade, create, or preserve what matters across the House of Joshi ecosystem.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
-              <GoldButton href="https://swap.thehouseofjoshi.com/" external>Launch Swap <ArrowRight size={16} className="ml-2" /></GoldButton>
               <GoldButton to="/ecosystem" variant="outline">Explore Ecosystem</GoldButton>
             </div>
             <p className="mt-5 text-xs text-muted-foreground">Start with a swap. Explore every realm at your own pace.</p>
           </div>
-          <div className="overflow-hidden rounded-3xl border border-primary/25 bg-[#090909] shadow-[0_0_60px_rgba(212,175,55,0.12)] lg:bg-[#090909]/70 lg:backdrop-blur-md">
-            <div className="flex items-center justify-between border-b border-primary/15 px-5 py-3">
-              <div><div className="text-[10px] tracking-[0.25em] text-primary">HOUSE OF JOSHI</div><h2 className="mt-1 font-display text-lg">Swap &amp; Bridge</h2></div>
-              <a href="https://swap.thehouseofjoshi.com/" target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:text-white">Open full app ↗</a>
+          <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-primary/25 bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+              <ArrowLeftRight size={20} aria-hidden="true" />
             </div>
-            <iframe title="House of Joshi Swap" src="https://swap.thehouseofjoshi.com/" loading="lazy" className="h-[430px] w-full border-0 bg-[#090909] sm:h-[500px] lg:bg-transparent" />
-            <p className="border-t border-white/10 px-4 py-2 text-[10px] text-muted-foreground">Swap interface provided by House of Joshi. Verify network and token details before confirming any transaction.</p>
+            <div className="min-w-0 flex-1">
+              <h2 className="font-display text-xl text-primary">HOJ Swap &amp; Bridge</h2>
+              <p className="mt-1 text-sm text-muted-foreground">Swap tokens and bridge across networks.</p>
+            </div>
+            <div className="w-full shrink-0 sm:w-auto">
+              <GoldButton href="https://swap.thehouseofjoshi.com/" external>
+                Launch Swap <ArrowRight size={16} className="ml-2" aria-hidden="true" />
+              </GoldButton>
+            </div>
           </div>
         </div>
       </section>
