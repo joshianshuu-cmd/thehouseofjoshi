@@ -69,15 +69,15 @@ function Home() {
             </div>
             <p className="mt-5 text-xs text-muted-foreground">Start with a swap. Explore every realm at your own pace.</p>
           </div>
-          <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-primary/25 bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
+          <div className="mx-auto flex w-full max-w-sm flex-col items-center gap-4 rounded-2xl border border-primary/25 text-center bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
               <ArrowLeftRight size={20} aria-hidden="true" />
             </div>
-            <div className="min-w-0 flex-1">
+            <div className="min-w-0">
               <h2 className="font-display text-xl text-primary">HOJ Swap &amp; Bridge</h2>
               <p className="mt-1 text-sm text-muted-foreground">Swap tokens and bridge across networks.</p>
             </div>
-            <div className="w-full shrink-0 sm:w-auto">
+            <div className="mt-1">
               <GoldButton href="https://swap.thehouseofjoshi.com/" external>
                 Launch Swap <ArrowRight size={16} className="ml-2" aria-hidden="true" />
               </GoldButton>
