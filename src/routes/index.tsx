@@ -59,7 +59,7 @@ function Home() {
             style={{ background: "radial-gradient(circle, rgba(255,215,106,0.16), rgba(212,175,55,0.05) 40%, transparent 70%)", filter: "blur(20px)" }} />
           <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/25 via-transparent to-[#050505]" />
         </div>
-        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
+        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-2 lg:gap-12">
           <div className="text-center lg:text-left">
             <div className="mb-5 text-[10px] tracking-[0.35em] text-primary sm:text-[11px]">WELCOME TO THE HOUSE</div>
             <h1 className="font-display text-4xl leading-[1.05] sm:text-6xl lg:text-7xl">One House.<br /><span className="gold-text">Choose your path.</span></h1>
@@ -69,7 +69,7 @@ function Home() {
             </div>
             <p className="mt-5 text-xs text-muted-foreground">Start with a swap. Explore every realm at your own pace.</p>
           </div>
-          <div className="mx-auto flex w-full min-w-0 max-w-[480px] flex-col items-center gap-4 rounded-2xl border border-primary/25 text-center bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
+          <div className="mx-auto flex w-full min-w-0 max-w-[480px] flex-col lg:mx-0 lg:justify-self-end items-center gap-4 rounded-2xl border border-primary/25 text-center bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
               <ArrowLeftRight size={20} aria-hidden="true" />
             </div>
