@@ -39,6 +39,15 @@ function Dreamweaver() {
           ))}
         </div>
       </Section>
+
+      <Section>
+        <div className="glass-strong rounded-3xl border border-primary/20 p-8 text-center sm:p-12">
+          <div className="text-[10px] tracking-[0.3em] text-primary">AFTER YOU MINT</div>
+          <h2 className="mx-auto mt-4 max-w-2xl font-display text-3xl sm:text-4xl">Want to preserve it for the future?</h2>
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">Store your digital keepsake in the Legacy Vault, a dedicated realm for preserving what matters.</p>
+          <div className="mt-7"><GoldButton href="https://legacyvault.thehouseofjoshi.com/" external>Explore Legacy Vault ↗</GoldButton></div>
+        </div>
+      </Section>
     </>
   );
 }

@@ -32,6 +32,7 @@ export function Footer() {
           ["Kaboom","https://kaboom.thehouseofjoshi.com/"],
           ["Joshi Astrals","https://joshiastrals.thehouseofjoshi.com/"],
           ["Crucible — The Idea Incubator","https://crucible.thehouseofjoshi.com/"],
+          ["Arcade","https://arcade.thehouseofjoshi.com/"],
         ]} />
         <FooterCol title="Discover" links={[
           ["About","/about"], ["Whitepaper","/whitepaper"], ["Kids","/kids"], ["Merch Store","/merch"], ["FAQ","/faq"], ["Security","/security"], ["Contact","/contact"],

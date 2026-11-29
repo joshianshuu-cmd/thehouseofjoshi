@@ -26,15 +26,15 @@ function Swap() {
                 <div>
                   <div className="font-display text-3xl leading-snug">Trade tokens across chains — from one sovereign portal.</div>
                   <div className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                    Connect your wallet and swap instantly. Supports Ethereum, USDC, USDT, Shibarium, Bone, Treat146b, Cronos, XRP, SHIB — SchismaticShib, Base, Oscar and BNB. Best-execution routing finds you the sharpest rate across leading DEX aggregators — no intermediaries, no custody.
+                    Connect your wallet to access API-routed swaps across 23 mainnets and a catalog of 716 tokens. Routing is handled through APIs with zero in-house liquidity pools. Review each route, network, and token before confirming.
                   </div>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
                   {[
-                    { label: "Chains supported", value: "12+" },
-                    { label: "Custody model", value: "Self" },
-                    { label: "Routing", value: "Best-rate" },
-                    { label: "Wallet required", value: "Yes" },
+                    { label: "Mainnets", value: "23" },
+                    { label: "Token catalog", value: "716" },
+                    { label: "Routing", value: "API-routed" },
+                    { label: "Liquidity pools", value: "Zero" },
                   ].map(s => (
                     <div key={s.label} className="rounded-xl bg-black/40 border border-primary/20 p-4">
                       <div className="text-xs text-muted-foreground">{s.label}</div>
@@ -49,9 +49,9 @@ function Swap() {
 
           <div className="space-y-5">
             {[
-              { icon: Layers, t: "Multichain by design", d: "Trade across Ethereum, USDC, USDT, Shibarium, Bone, Treat146b, Cronos, XRP, SHIB — SchismaticShib, Base, Oscar and BNB from one sovereign portal." },
-              { icon: Shield, t: "Self-custody first", d: "Connect your own wallet. The Joshi protocol never holds your assets." },
-              { icon: Zap, t: "Optimized routing", d: "Best-execution routing across the leading DEX aggregators." },
+              { icon: Layers, t: "Multichain by design", d: "Explore swaps across 23 supported mainnets and a catalog of 716 tokens." },
+              { icon: Shield, t: "Non-custodial flow", d: "Connect your own wallet and review each transaction before signing." },
+              { icon: Zap, t: "API-routed", d: "Swap routing is API-based, with zero in-house liquidity pools." },
             ].map(f => (
               <div key={f.t} className="glass rounded-2xl p-6 flex gap-5">
                 <div className="h-11 w-11 shrink-0 rounded-xl bg-primary/10 border border-primary/30 flex items-center justify-center"><f.icon size={18} className="text-primary" /></div>
