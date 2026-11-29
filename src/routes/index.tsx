@@ -70,12 +70,12 @@ function Home() {
             </div>
             <p className="mt-5 text-xs text-muted-foreground">Start with a swap. Explore every realm at your own pace.</p>
           </div>
-          <div className="overflow-hidden rounded-3xl border border-primary/25 bg-[#090909] shadow-[0_0_60px_rgba(212,175,55,0.12)]">
+          <div className="overflow-hidden rounded-3xl border border-primary/25 bg-[#090909] shadow-[0_0_60px_rgba(212,175,55,0.12)] lg:bg-[#090909]/70 lg:backdrop-blur-md">
             <div className="flex items-center justify-between border-b border-primary/15 px-5 py-3">
               <div><div className="text-[10px] tracking-[0.25em] text-primary">HOUSE OF JOSHI</div><h2 className="mt-1 font-display text-lg">Swap &amp; Bridge</h2></div>
               <a href="https://swap.thehouseofjoshi.com/" target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:text-white">Open full app ↗</a>
             </div>
-            <iframe title="House of Joshi Swap" src="https://swap.thehouseofjoshi.com/" loading="lazy" className="h-[430px] w-full border-0 bg-[#090909] sm:h-[500px]" />
+            <iframe title="House of Joshi Swap" src="https://swap.thehouseofjoshi.com/" loading="lazy" className="h-[430px] w-full border-0 bg-[#090909] sm:h-[500px] lg:bg-transparent" />
             <p className="border-t border-white/10 px-4 py-2 text-[10px] text-muted-foreground">Swap interface provided by House of Joshi. Verify network and token details before confirming any transaction.</p>
           </div>
         </div>
