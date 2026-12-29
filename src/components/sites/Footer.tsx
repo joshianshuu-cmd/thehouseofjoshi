@@ -28,6 +28,7 @@ export function Footer() {
           ["Legacy Vault","/legacy-vault"], ["Dreamweaver","/dreamweaver"], ["Staking","/staking"], ["Treasury / DAO","/treasury"],
         ]} external={[
           ["Aura","https://aura.thehouseofjoshi.com/"],
+          ["Itty Bitty","https://ittybitty.thehouseofjoshi.com/"],
           ["Kingdom Within","https://kingdomwithin.thehouseofjoshi.com/"],
           ["Kaboom","https://kaboom.thehouseofjoshi.com/"],
           ["Joshi Astrals","https://joshiastrals.thehouseofjoshi.com/"],

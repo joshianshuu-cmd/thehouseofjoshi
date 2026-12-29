@@ -31,7 +31,7 @@ const CHAINS = [
 
 const INTENT_PATHS = [
   { icon: Layers, title: "Trade & Collect", description: "Swap across networks, discover collections, and find your next favorite.", apps: [{ name: "HOJ Swap", href: "https://swap.thehouseofjoshi.com/", external: true }, { name: "Aura", href: "https://aura.thehouseofjoshi.com/", external: true }, { name: "NFT Launchpad", href: "/nft-launchpad" }] },
-  { icon: Palette, title: "Create & Mint", description: "Shape an idea, make it yours, and bring it into the world.", apps: [{ name: "Dreamweaver", href: "/dreamweaver" }, { name: "Kingdom Within", href: "https://kingdomwithin.thehouseofjoshi.com/", external: true }, { name: "Crucible", href: "https://crucible.thehouseofjoshi.com/", external: true }] },
+  { icon: Palette, title: "Create & Mint", description: "Shape an idea, make it yours, and bring it into the world.", apps: [{ name: "Itty Bitty", href: "https://ittybitty.thehouseofjoshi.com/", external: true }, { name: "Dreamweaver", href: "/dreamweaver" }, { name: "Kingdom Within", href: "https://kingdomwithin.thehouseofjoshi.com/", external: true }, { name: "Crucible", href: "https://crucible.thehouseofjoshi.com/", external: true }] },
   { icon: Vault, title: "Preserve & Govern", description: "Protect digital heritage, learn, and take part in the House.", apps: [{ name: "Legacy Vault", href: "https://www.legacyvault.thehouseofjoshi.com/", external: true }, { name: "Treasury", href: "/treasury" }, { name: "Kids Portal", href: "/kids" }, { name: "Merch Store", href: "/merch" }] },
 ];
 

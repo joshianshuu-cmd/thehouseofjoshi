@@ -14,6 +14,7 @@ const ITEMS = [
   { icon: ShoppingBag, name: "Aura", to: "https://aura.thehouseofjoshi.com/", external: true, desc: "Trade and discover exclusive NFT collections across the Joshi ecosystem." },
   { icon: Orbit, name: "Kingdom Within", to: "https://kingdomwithin.thehouseofjoshi.com/", external: true, desc: "The Malkuta Protocol translates sacred text into verifiable frequency, color, and deterministic geometric form." },
   { icon: Vault, name: "Legacy Vault", to: "https://www.legacyvault.thehouseofjoshi.com/", external: true, desc: "A cinematic vault built for trust, permanence and future generations." },
+  { icon: Palette, name: "Itty Bitty", to: "https://ittybitty.thehouseofjoshi.com/", external: true, desc: "Customize a pencil with expressions, outfits and accessories, then share your design." },
   { icon: Palette, name: "Dreamweaver", to: "/dreamweaver", desc: "Mint the dreams as NFTs in an immersive creative atmosphere." },
   { icon: Crown, name: "Treasury / DAO", to: "/treasury", desc: "Sovereign governance, treasury operations and on-chain proposals." },
   { icon: Baby, name: "Kids", to: "/kids", desc: "A safe educational realm where the next generation learns Web3." },
