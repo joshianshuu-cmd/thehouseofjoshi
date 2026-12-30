@@ -47,6 +47,8 @@ const INTENT_PATHS = [
 const COLLECTIONS = [
   { name: "Mergirlz Vol. 2", chain: "Polygon", image: "/collections/mergirlz-vol-2.webp", alt: "MG #77 from Mergirlz Vol. 2", href: "https://aura.thehouseofjoshi.com/collection/137/0xae3520842d5a25E6E68E07906d37A3E6c0807C51" },
   { name: "Joshi Astrals", chain: "Arc", image: "/collections/joshi-astral-44.webp", alt: "Joshi Astral #44, a lavender companion with a floral crown", href: "https://joshiastrals.thehouseofjoshi.com/" },
+  { name: "Kingdom Within", chain: "Base", image: "/collections/kingdom-within.webp", alt: "Kingdom Within collection artwork", href: "https://kingdomwithin.thehouseofjoshi.com/collection" },
+  { name: "Kaboom · Agent X-84", chain: "Base", image: "/collections/kaboom-agent-x84.webp", alt: "Kaboom Agent X-84 artwork", href: "https://kaboom.thehouseofjoshi.com/collection/gallery.html" },
 ];
 
 function Home() {
@@ -89,12 +91,12 @@ function Home() {
       </section>
 
       <Section id="collections" title="Collections" className="scroll-mt-24">
-        <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {COLLECTIONS.map(collection => (
             <a key={collection.name} href={collection.href} target="_blank" rel="noopener noreferrer"
               className="group glass overflow-hidden rounded-2xl transition hover:border-primary/50 focus-visible:outline-primary">
               <img src={collection.image} alt={collection.alt} loading="lazy"
-                className="aspect-square w-full object-cover" />
+                className="aspect-square w-full bg-black/30 object-contain" />
               <div className="flex items-center justify-between gap-4 p-5">
                 <div>
                   <h3 className="font-display text-xl">{collection.name}</h3>
