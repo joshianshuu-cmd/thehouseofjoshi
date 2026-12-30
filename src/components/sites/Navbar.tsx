@@ -17,7 +17,7 @@ const PATHWAYS: { title: string; description: string; icon: typeof Layers; apps:
   {
     title: "Create & Mint", description: "Bring ideas and creative work into the House.", icon: Palette,
     apps: [
-      { name: "Itty Bitty", description: "Dress up a pencil and share your creation.", href: "https://ittybitty.thehouseofjoshi.com/", external: true },
+      { name: "Itty Bitty (Coming soon)", description: "Dress up a pencil and share your creation.", href: "/ecosystem#itty-bitty" },
       { name: "Dreamweaver", description: "Create and mint imaginative work.", href: "/dreamweaver" },
       { name: "Kingdom Within", description: "Explore scripture through generative geometry.", href: "https://kingdomwithin.thehouseofjoshi.com/", external: true },
       { name: "Crucible", description: "Ideas grow in the open.", href: "https://crucible.thehouseofjoshi.com/", external: true },

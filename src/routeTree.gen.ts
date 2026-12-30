@@ -9,97 +9,28 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WhitepaperRouteImport } from './routes/whitepaper'
-import { Route as TreasuryRouteImport } from './routes/treasury'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as SwapRouteImport } from './routes/swap'
-import { Route as StakingRouteImport } from './routes/staking'
-import { Route as SecurityRouteImport } from './routes/security'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as NftLaunchpadRouteImport } from './routes/nft-launchpad'
-import { Route as MerchRouteImport } from './routes/merch'
-import { Route as LegacyVaultRouteImport } from './routes/legacy-vault'
-import { Route as KidsRouteImport } from './routes/kids'
-import { Route as FaqRouteImport } from './routes/faq'
-import { Route as EcosystemRouteImport } from './routes/ecosystem'
-import { Route as DreamweaverRouteImport } from './routes/dreamweaver'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DreamweaverRouteImport } from './routes/dreamweaver'
+import { Route as EcosystemRouteImport } from './routes/ecosystem'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as KidsRouteImport } from './routes/kids'
+import { Route as LegacyVaultRouteImport } from './routes/legacy-vault'
+import { Route as MerchRouteImport } from './routes/merch'
+import { Route as NftLaunchpadRouteImport } from './routes/nft-launchpad'
+import { Route as OfficialLinksRouteImport } from './routes/official-links'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SecurityRouteImport } from './routes/security'
+import { Route as StakingRouteImport } from './routes/staking'
+import { Route as SwapRouteImport } from './routes/swap'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TreasuryRouteImport } from './routes/treasury'
+import { Route as WhitepaperRouteImport } from './routes/whitepaper'
 
-const WhitepaperRoute = WhitepaperRouteImport.update({
-  id: '/whitepaper',
-  path: '/whitepaper',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TreasuryRoute = TreasuryRouteImport.update({
-  id: '/treasury',
-  path: '/treasury',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SwapRoute = SwapRouteImport.update({
-  id: '/swap',
-  path: '/swap',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StakingRoute = StakingRouteImport.update({
-  id: '/staking',
-  path: '/staking',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SecurityRoute = SecurityRouteImport.update({
-  id: '/security',
-  path: '/security',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NftLaunchpadRoute = NftLaunchpadRouteImport.update({
-  id: '/nft-launchpad',
-  path: '/nft-launchpad',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MerchRoute = MerchRouteImport.update({
-  id: '/merch',
-  path: '/merch',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LegacyVaultRoute = LegacyVaultRouteImport.update({
-  id: '/legacy-vault',
-  path: '/legacy-vault',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KidsRoute = KidsRouteImport.update({
-  id: '/kids',
-  path: '/kids',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FaqRoute = FaqRouteImport.update({
-  id: '/faq',
-  path: '/faq',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EcosystemRoute = EcosystemRouteImport.update({
-  id: '/ecosystem',
-  path: '/ecosystem',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DreamweaverRoute = DreamweaverRouteImport.update({
-  id: '/dreamweaver',
-  path: '/dreamweaver',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -107,9 +38,84 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DreamweaverRoute = DreamweaverRouteImport.update({
+  id: '/dreamweaver',
+  path: '/dreamweaver',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcosystemRoute = EcosystemRouteImport.update({
+  id: '/ecosystem',
+  path: '/ecosystem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KidsRoute = KidsRouteImport.update({
+  id: '/kids',
+  path: '/kids',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LegacyVaultRoute = LegacyVaultRouteImport.update({
+  id: '/legacy-vault',
+  path: '/legacy-vault',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MerchRoute = MerchRouteImport.update({
+  id: '/merch',
+  path: '/merch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NftLaunchpadRoute = NftLaunchpadRouteImport.update({
+  id: '/nft-launchpad',
+  path: '/nft-launchpad',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OfficialLinksRoute = OfficialLinksRouteImport.update({
+  id: '/official-links',
+  path: '/official-links',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SecurityRoute = SecurityRouteImport.update({
+  id: '/security',
+  path: '/security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StakingRoute = StakingRouteImport.update({
+  id: '/staking',
+  path: '/staking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SwapRoute = SwapRouteImport.update({
+  id: '/swap',
+  path: '/swap',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TreasuryRoute = TreasuryRouteImport.update({
+  id: '/treasury',
+  path: '/treasury',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhitepaperRoute = WhitepaperRouteImport.update({
+  id: '/whitepaper',
+  path: '/whitepaper',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -124,6 +130,7 @@ export interface FileRoutesByFullPath {
   '/legacy-vault': typeof LegacyVaultRoute
   '/merch': typeof MerchRoute
   '/nft-launchpad': typeof NftLaunchpadRoute
+  '/official-links': typeof OfficialLinksRoute
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/staking': typeof StakingRoute
@@ -143,6 +150,7 @@ export interface FileRoutesByTo {
   '/legacy-vault': typeof LegacyVaultRoute
   '/merch': typeof MerchRoute
   '/nft-launchpad': typeof NftLaunchpadRoute
+  '/official-links': typeof OfficialLinksRoute
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/staking': typeof StakingRoute
@@ -163,6 +171,7 @@ export interface FileRoutesById {
   '/legacy-vault': typeof LegacyVaultRoute
   '/merch': typeof MerchRoute
   '/nft-launchpad': typeof NftLaunchpadRoute
+  '/official-links': typeof OfficialLinksRoute
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/staking': typeof StakingRoute
@@ -184,6 +193,7 @@ export interface FileRouteTypes {
     | '/legacy-vault'
     | '/merch'
     | '/nft-launchpad'
+    | '/official-links'
     | '/privacy'
     | '/security'
     | '/staking'
@@ -203,6 +213,7 @@ export interface FileRouteTypes {
     | '/legacy-vault'
     | '/merch'
     | '/nft-launchpad'
+    | '/official-links'
     | '/privacy'
     | '/security'
     | '/staking'
@@ -222,6 +233,7 @@ export interface FileRouteTypes {
     | '/legacy-vault'
     | '/merch'
     | '/nft-launchpad'
+    | '/official-links'
     | '/privacy'
     | '/security'
     | '/staking'
@@ -242,6 +254,7 @@ export interface RootRouteChildren {
   LegacyVaultRoute: typeof LegacyVaultRoute
   MerchRoute: typeof MerchRoute
   NftLaunchpadRoute: typeof NftLaunchpadRoute
+  OfficialLinksRoute: typeof OfficialLinksRoute
   PrivacyRoute: typeof PrivacyRoute
   SecurityRoute: typeof SecurityRoute
   StakingRoute: typeof StakingRoute
@@ -253,109 +266,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/whitepaper': {
-      id: '/whitepaper'
-      path: '/whitepaper'
-      fullPath: '/whitepaper'
-      preLoaderRoute: typeof WhitepaperRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/treasury': {
-      id: '/treasury'
-      path: '/treasury'
-      fullPath: '/treasury'
-      preLoaderRoute: typeof TreasuryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/swap': {
-      id: '/swap'
-      path: '/swap'
-      fullPath: '/swap'
-      preLoaderRoute: typeof SwapRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/staking': {
-      id: '/staking'
-      path: '/staking'
-      fullPath: '/staking'
-      preLoaderRoute: typeof StakingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/security': {
-      id: '/security'
-      path: '/security'
-      fullPath: '/security'
-      preLoaderRoute: typeof SecurityRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nft-launchpad': {
-      id: '/nft-launchpad'
-      path: '/nft-launchpad'
-      fullPath: '/nft-launchpad'
-      preLoaderRoute: typeof NftLaunchpadRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/merch': {
-      id: '/merch'
-      path: '/merch'
-      fullPath: '/merch'
-      preLoaderRoute: typeof MerchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/legacy-vault': {
-      id: '/legacy-vault'
-      path: '/legacy-vault'
-      fullPath: '/legacy-vault'
-      preLoaderRoute: typeof LegacyVaultRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kids': {
-      id: '/kids'
-      path: '/kids'
-      fullPath: '/kids'
-      preLoaderRoute: typeof KidsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/faq': {
-      id: '/faq'
-      path: '/faq'
-      fullPath: '/faq'
-      preLoaderRoute: typeof FaqRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ecosystem': {
-      id: '/ecosystem'
-      path: '/ecosystem'
-      fullPath: '/ecosystem'
-      preLoaderRoute: typeof EcosystemRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/dreamweaver': {
-      id: '/dreamweaver'
-      path: '/dreamweaver'
-      fullPath: '/dreamweaver'
-      preLoaderRoute: typeof DreamweaverRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -365,11 +280,116 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dreamweaver': {
+      id: '/dreamweaver'
+      path: '/dreamweaver'
+      fullPath: '/dreamweaver'
+      preLoaderRoute: typeof DreamweaverRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecosystem': {
+      id: '/ecosystem'
+      path: '/ecosystem'
+      fullPath: '/ecosystem'
+      preLoaderRoute: typeof EcosystemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kids': {
+      id: '/kids'
+      path: '/kids'
+      fullPath: '/kids'
+      preLoaderRoute: typeof KidsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/legacy-vault': {
+      id: '/legacy-vault'
+      path: '/legacy-vault'
+      fullPath: '/legacy-vault'
+      preLoaderRoute: typeof LegacyVaultRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/merch': {
+      id: '/merch'
+      path: '/merch'
+      fullPath: '/merch'
+      preLoaderRoute: typeof MerchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nft-launchpad': {
+      id: '/nft-launchpad'
+      path: '/nft-launchpad'
+      fullPath: '/nft-launchpad'
+      preLoaderRoute: typeof NftLaunchpadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/official-links': {
+      id: '/official-links'
+      path: '/official-links'
+      fullPath: '/official-links'
+      preLoaderRoute: typeof OfficialLinksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/security': {
+      id: '/security'
+      path: '/security'
+      fullPath: '/security'
+      preLoaderRoute: typeof SecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/staking': {
+      id: '/staking'
+      path: '/staking'
+      fullPath: '/staking'
+      preLoaderRoute: typeof StakingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/swap': {
+      id: '/swap'
+      path: '/swap'
+      fullPath: '/swap'
+      preLoaderRoute: typeof SwapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/treasury': {
+      id: '/treasury'
+      path: '/treasury'
+      fullPath: '/treasury'
+      preLoaderRoute: typeof TreasuryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/whitepaper': {
+      id: '/whitepaper'
+      path: '/whitepaper'
+      fullPath: '/whitepaper'
+      preLoaderRoute: typeof WhitepaperRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -386,6 +406,7 @@ const rootRouteChildren: RootRouteChildren = {
   LegacyVaultRoute: LegacyVaultRoute,
   MerchRoute: MerchRoute,
   NftLaunchpadRoute: NftLaunchpadRoute,
+  OfficialLinksRoute: OfficialLinksRoute,
   PrivacyRoute: PrivacyRoute,
   SecurityRoute: SecurityRoute,
   StakingRoute: StakingRoute,
@@ -397,13 +418,3 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

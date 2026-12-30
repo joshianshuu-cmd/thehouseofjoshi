@@ -1,10 +1,10 @@
-import { useState, useCallback, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { QueryClient } from "@tanstack/react-query";
-import { Outlet, Link, createRootRouteWithContext, useRouter } from "@tanstack/react-router";
+import { Outlet, Link, createRootRouteWithContext, useRouter, useRouterState } from "@tanstack/react-router";
 import { Navbar } from "@/components/sites/Navbar";
 import { Footer } from "@/components/sites/Footer";
 import { StarField } from "@/components/sites/StarField";
-import { LoadingScreen } from "@/components/sites/LoadingScreen";
+import { getPageMetadata } from "@/lib/page-metadata";
 import JoshiConcierge from "@/components/sites/JoshiConcierge";
 
 function NotFoundComponent() {
@@ -45,26 +45,35 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
-  head: () => ({
-    scripts: [
-      {
-        src: "https://www.googletagmanager.com/gtag/js?id=G-DECPDW2ELX",
-        async: true,
-      },
-      {
-        innerHTML: `
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-DECPDW2ELX');
-        `,
-      },
-    ],
-  }),
+
 });
 
 function RootComponent() {
-  const [loaded, setLoaded] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  const matches = useRouterState({ select: state => state.matches });
+
+  useEffect(() => setMounted(true), []);
+
+  useEffect(() => {
+    const metadata = getPageMetadata(matches);
+    if (!metadata) return;
+
+    document.title = metadata.title;
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", metadata.canonical);
+    const tags = {
+      'meta[name="description"]': metadata.description,
+      'meta[property="og:url"]': metadata.canonical,
+      'meta[property="og:title"]': metadata.socialTitle,
+      'meta[property="og:description"]': metadata.socialDescription,
+      'meta[property="og:image"]': metadata.image,
+      'meta[name="twitter:title"]': metadata.socialTitle,
+      'meta[name="twitter:description"]': metadata.socialDescription,
+      'meta[name="twitter:image"]': metadata.image,
+    };
+    for (const [selector, content] of Object.entries(tags)) {
+      document.querySelector(selector)?.setAttribute("content", content);
+    }
+  }, [matches]);
 
   useEffect(() => {
     type WebMcpContext = {
@@ -121,22 +130,15 @@ function RootComponent() {
     }
   }, []);
 
-  const handleLoadComplete = useCallback(() => {
-    setLoaded(true);
-  }, []);
-
   return (
     <>
-      {!loaded && <LoadingScreen onComplete={handleLoadComplete} />}
-      <div className={`transition-opacity duration-700 ${loaded ? "opacity-100" : "opacity-0"}`}>
-        <StarField />
-        <Navbar />
-        <main className="relative z-10">
-          <Outlet />
-        </main>
-        <Footer />
-      </div>
-      {loaded && <JoshiConcierge />}
+      {mounted && <StarField />}
+      <Navbar />
+      <main className="relative z-10">
+        <Outlet />
+      </main>
+      <Footer />
+      {mounted && <JoshiConcierge />}
     </>
   );
 }

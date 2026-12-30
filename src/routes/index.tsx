@@ -1,3 +1,4 @@
+import { TOKENS } from "@/lib/official-links";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import castle from "@/assets/castle-hero.jpg";
 import { Section, GoldButton } from "@/components/sites/Section";
@@ -9,7 +10,7 @@ export const Route = createFileRoute("/")({
     links: [{ rel: "canonical", href: "https://thehouseofjoshi.com/" }],
     meta: [
       { title: "House of Joshi — The Sovereign Web3 Ecosystem" },
-      { name: "description", content: "Choose your path through the House of Joshi: trade and collect, create and mint, or preserve and govern." },
+      { name: "description", content: "Trade tokens, collect NFTs, and create with the House of Joshi." },
     ],
   }),
   component: Home,
@@ -29,17 +30,23 @@ const CHAINS = [
   { name: "XRP", color: "#23292F", logo: "/networks/xrp.svg" },
 ];
 
+const BEGINNER_GUIDE = "https://aura.thehouseofjoshi.com/learn";
+
+const HERO_DOORS = [
+  { name: "Trade", detail: "HOJ Swap & Bridge", href: "https://swap.thehouseofjoshi.com/", icon: ArrowLeftRight },
+  { name: "Collect", detail: "Mergirlz Vol. 2 & Joshi Astrals", href: "#collections", icon: Gem },
+  { name: "Create", detail: "NFT Launchpad", href: "/nft-launchpad", icon: Palette },
+];
+
 const INTENT_PATHS = [
   { icon: Layers, title: "Trade & Collect", description: "Swap across networks, discover collections, and find your next favorite.", apps: [{ name: "HOJ Swap", href: "https://swap.thehouseofjoshi.com/", external: true }, { name: "Aura", href: "https://aura.thehouseofjoshi.com/", external: true }, { name: "NFT Launchpad", href: "/nft-launchpad" }] },
-  { icon: Palette, title: "Create & Mint", description: "Shape an idea, make it yours, and bring it into the world.", apps: [{ name: "Itty Bitty", href: "https://ittybitty.thehouseofjoshi.com/", external: true }, { name: "Dreamweaver", href: "/dreamweaver" }, { name: "Kingdom Within", href: "https://kingdomwithin.thehouseofjoshi.com/", external: true }, { name: "Crucible", href: "https://crucible.thehouseofjoshi.com/", external: true }] },
+  { icon: Palette, title: "Create & Mint", description: "Shape an idea, make it yours, and bring it into the world.", apps: [{ name: "Itty Bitty (Coming soon)", href: "/ecosystem#itty-bitty" }, { name: "Dreamweaver", href: "/dreamweaver" }, { name: "Kingdom Within", href: "https://kingdomwithin.thehouseofjoshi.com/", external: true }, { name: "Crucible", href: "https://crucible.thehouseofjoshi.com/", external: true }] },
   { icon: Vault, title: "Preserve & Govern", description: "Protect digital heritage, learn, and take part in the House.", apps: [{ name: "Legacy Vault", href: "https://www.legacyvault.thehouseofjoshi.com/", external: true }, { name: "Treasury", href: "/treasury" }, { name: "Kids Portal", href: "/kids" }, { name: "Merch Store", href: "/merch" }] },
 ];
 
-const TOKENS = [
-  { name: "Queen Joshi", symbol: "$QUEENJOSHI", chain: "Base", url: "https://basescan.org/token/0x1f2f727f043e5f92371f853084242a3584c70aa5" },
-  { name: "King Joshi", symbol: "$KINGJOSHI", chain: "Base", url: "https://basescan.org/token/0x8a668278adb0638df48411dc9971e1ad29516483" },
-  { name: "KIND", symbol: "$KIND", chain: "Cronos", url: "https://explorer.cronos.org/address/0xb65e00ea8a113a819628a240d4c1702db5cc7aae" },
-  { name: "NBAA", symbol: "$NBAA", chain: "Cronos", url: "https://explorer.cronos.org/address/0x190fd3e5172a41f8048d3f9d82e2ee2b2f8a29dd" },
+const COLLECTIONS = [
+  { name: "Mergirlz Vol. 2", chain: "Polygon", image: "/collections/mergirlz-vol-2.webp", alt: "MG #77 from Mergirlz Vol. 2", href: "https://aura.thehouseofjoshi.com/collection/137/0xae3520842d5a25E6E68E07906d37A3E6c0807C51" },
+  { name: "Joshi Astrals", chain: "Arc", image: "/collections/joshi-astral-44.webp", alt: "Joshi Astral #44, a lavender companion with a floral crown", href: "https://joshiastrals.thehouseofjoshi.com/" },
 ];
 
 function Home() {
@@ -59,37 +66,68 @@ function Home() {
             style={{ background: "radial-gradient(circle, rgba(255,215,106,0.16), rgba(212,175,55,0.05) 40%, transparent 70%)", filter: "blur(20px)" }} />
           <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/25 via-transparent to-[#050505]" />
         </div>
-        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 lg:grid-cols-2 lg:gap-12">
-          <div className="text-center lg:text-left">
-            <div className="mb-5 text-[10px] tracking-[0.35em] text-primary sm:text-[11px]">WELCOME TO THE HOUSE</div>
-            <h1 className="font-display text-4xl leading-[1.05] sm:text-6xl lg:text-7xl">One House.<br /><span className="gold-text">Choose your path.</span></h1>
-            <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground lg:mx-0 sm:text-lg">Trade, create, or preserve what matters across the House of Joshi ecosystem.</p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
-              <GoldButton to="/ecosystem" variant="outline">Explore Ecosystem</GoldButton>
-            </div>
-            <p className="mt-5 text-xs text-muted-foreground">Start with a swap. Explore every realm at your own pace.</p>
+        <div className="relative z-10 mx-auto max-w-6xl px-6 text-center">
+          <h1 className="font-display text-4xl leading-tight sm:text-6xl lg:text-7xl">House of Joshi</h1>
+          <nav aria-label="Choose your path" className="mt-8 grid gap-4 sm:mt-12 sm:grid-cols-3 sm:gap-5">
+            {HERO_DOORS.map(door => (
+              <a key={door.name} href={door.href}
+                className="group flex min-h-28 items-center gap-4 rounded-t-[2rem] rounded-b-xl border border-primary/40 bg-black/70 px-5 py-5 text-left transition hover:border-primary hover:bg-primary/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:min-h-56 sm:flex-col sm:justify-center sm:gap-3 sm:rounded-t-[4rem] sm:px-4 sm:text-center">
+                <door.icon size={28} className="shrink-0 text-primary" aria-hidden="true" />
+                <span className="flex-1 sm:flex-none">
+                  <span className="block font-display text-3xl lg:text-4xl">{door.name}</span>
+                  <span className="mt-1 block text-sm text-muted-foreground">{door.detail}</span>
+                </span>
+                <ArrowRight size={18} className="shrink-0 text-primary transition group-hover:translate-x-1" aria-hidden="true" />
+              </a>
+            ))}
+          </nav>
+          <a href={BEGINNER_GUIDE}
+            className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full border border-primary/40 bg-black/70 px-5 py-2.5 text-sm text-primary hover:border-primary hover:bg-primary/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+            New to Web3? Read Aura’s beginner guides <ArrowRight size={15} aria-hidden="true" />
+          </a>
+        </div>
+      </section>
+
+      <Section id="collections" title="Collections" className="scroll-mt-24">
+        <div className="mx-auto grid max-w-4xl gap-6 sm:grid-cols-2">
+          {COLLECTIONS.map(collection => (
+            <a key={collection.name} href={collection.href} target="_blank" rel="noopener noreferrer"
+              className="group glass overflow-hidden rounded-2xl transition hover:border-primary/50 focus-visible:outline-primary">
+              <img src={collection.image} alt={collection.alt} loading="lazy"
+                className="aspect-square w-full object-cover" />
+              <div className="flex items-center justify-between gap-4 p-5">
+                <div>
+                  <h3 className="font-display text-xl">{collection.name}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{collection.chain}</p>
+                </div>
+                <ArrowRight size={20} className="shrink-0 text-primary" aria-hidden="true" />
+              </div>
+            </a>
+          ))}
+        </div>
+      </Section>
+
+      <section aria-label="Swap widget" className="relative z-10 mb-8 px-6">
+        <div className="mx-auto flex w-full min-w-0 max-w-[480px] flex-col items-center gap-4 rounded-2xl border border-primary/25 text-center bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+            <ArrowLeftRight size={20} aria-hidden="true" />
           </div>
-          <div className="mx-auto flex w-full min-w-0 max-w-[480px] flex-col lg:mx-0 lg:justify-self-end items-center gap-4 rounded-2xl border border-primary/25 text-center bg-[#090909]/70 p-5 shadow-[0_0_32px_rgba(212,175,55,0.10)] backdrop-blur-md">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
-              <ArrowLeftRight size={20} aria-hidden="true" />
-            </div>
-            <div className="min-w-0">
-              <h2 className="font-display text-xl text-primary">HOJ Swap &amp; Bridge</h2>
-              <p className="mt-1 text-sm text-muted-foreground">Swap tokens and bridge across networks.</p>
-            </div>
-            <div className="swap-wrapper relative z-[1] mx-auto box-border w-full min-w-0 max-w-[480px] overflow-hidden rounded-xl">
-              <iframe
-                title="House of Joshi Swap & Bridge"
-                src="https://swap.thehouseofjoshi.com/"
-                loading="lazy"
-                className="block h-[540px] w-full min-w-0 max-w-full border-0"
-              />
-            </div>
-            <div className="mt-1">
-              <GoldButton href="https://swap.thehouseofjoshi.com/" external>
-                Launch Swap <ArrowRight size={16} className="ml-2" aria-hidden="true" />
-              </GoldButton>
-            </div>
+          <div className="min-w-0">
+            <h2 className="font-display text-xl text-primary">HOJ Swap &amp; Bridge</h2>
+            <p className="mt-1 text-sm text-muted-foreground">Swap tokens and bridge across networks.</p>
+          </div>
+          <div className="swap-wrapper relative z-[1] mx-auto box-border w-full min-w-0 max-w-[480px] overflow-hidden rounded-xl">
+            <iframe
+              title="House of Joshi Swap & Bridge"
+              src="https://swap.thehouseofjoshi.com/"
+              loading="lazy"
+              className="block h-[540px] w-full min-w-0 max-w-full border-0"
+            />
+          </div>
+          <div className="mt-1">
+            <GoldButton href="https://swap.thehouseofjoshi.com/" external>
+              Launch Swap <ArrowRight size={16} className="ml-2" aria-hidden="true" />
+            </GoldButton>
           </div>
         </div>
       </section>
@@ -113,7 +151,7 @@ function Home() {
           {[
             { icon: Coins, title: "Traders & Holders", steps: ["Connect your wallet in HOJ Swap", "Swap across supported networks", "Track community burns on-chain"], href: "https://swap.thehouseofjoshi.com/", label: "Launch Swap", external: true },
             { icon: Palette, title: "Creators & Collectors", steps: ["Discover collections in Aura", "Create in Dreamweaver or Kingdom Within", "Launch a collection when you’re ready"], href: "https://aura.thehouseofjoshi.com/", label: "Explore Aura", external: true },
-            { icon: Gem, title: "New to Web3", steps: ["Start with plain-English guides", "Learn at your own pace", "Explore without connecting a wallet"], href: "/kids", label: "Visit the beginner portal", external: false },
+            { icon: Gem, title: "New to Web3", steps: ["Start with plain-English guides", "Learn at your own pace", "Explore without connecting a wallet"], href: BEGINNER_GUIDE, label: "Visit the beginner guides", external: true },
           ].map(card => <article key={card.title} className="glass rounded-2xl border border-white/10 p-7 sm:p-8">
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-primary/30 bg-primary/10"><card.icon size={20} className="text-primary" /></div>
             <h3 className="font-display text-2xl">{card.title}</h3>

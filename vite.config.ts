@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import viteTsconfigPaths from "vite-tsconfig-paths";
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [
     react(),
     tailwindcss(),
@@ -17,6 +17,7 @@ export default defineConfig({
   },
   build: {
     outDir: "dist",
+    copyPublicDir: !isSsrBuild,
     assetsInlineLimit: 4096,
     chunkSizeWarningLimit: 1000,
   },
@@ -29,4 +30,4 @@ export default defineConfig({
   server: {
     watch: null,
   },
-});
+}));

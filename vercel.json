@@ -16,72 +16,8 @@
       "destination": "/api/home-markdown"
     },
     {
-      "source": "/about",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/ecosystem",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/swap",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/nft-launchpad",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/legacy-vault",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/dreamweaver",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/staking",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/treasury",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/merch",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/kids",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/whitepaper",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/faq",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/security",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/contact",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/terms",
-      "destination": "/site-shell.html"
-    },
-    {
-      "source": "/privacy",
-      "destination": "/site-shell.html"
-    },
-    {
       "source": "/",
-      "destination": "/site-shell.html"
+      "destination": "/home"
     }
   ],
   "headers": [
@@ -117,5 +53,6 @@
     "env": {
       "NODE_VERSION": "20"
     }
-  }
+  },
+  "cleanUrls": true
 }

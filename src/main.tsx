@@ -1,18 +1,9 @@
-import { createRoot } from "react-dom/client";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { RouterProvider, createRouter } from "@tanstack/react-router";
-import { routeTree } from "./routeTree.gen";
-import { WalletProvider } from "./components/sites/WalletProvider";
+import { createRoot, hydrateRoot } from "react-dom/client";
+import { SiteApp } from "./components/sites/SiteApp";
+import { getRouter } from "./router";
 import "./styles.css";
 
-const queryClient = new QueryClient();
-
-const router = createRouter({
-  routeTree,
-  context: { queryClient },
-  scrollRestoration: true,
-  defaultPreloadStaleTime: 0,
-});
+const router = getRouter();
 
 declare module "@tanstack/react-router" {
   interface Register {
@@ -20,14 +11,18 @@ declare module "@tanstack/react-router" {
   }
 }
 
-const rootElement = document.getElementById("root");
-if (rootElement) {
-  const root = createRoot(rootElement);
-  root.render(
-    <QueryClientProvider client={queryClient}>
-      <WalletProvider>
-        <RouterProvider router={router} />
-      </WalletProvider>
-    </QueryClientProvider>
-  );
+async function mount() {
+  const element = document.getElementById("root");
+  if (!element) return;
+  const app = <SiteApp router={router} />;
+  if (element.dataset.prerendered === "true") {
+    // Use the server route boundary layout while hydrating the static HTML.
+    router.ssr = { manifest: undefined };
+    await router.load();
+    hydrateRoot(element, app);
+  } else {
+    createRoot(element).render(app);
+  }
 }
+
+void mount();
